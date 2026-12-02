@@ -246,6 +246,222 @@
                 "Barbonoir"
             ],
             "good_answer": "Barbouille"
+        },
+        "11": {
+            "question": "De quelle couleur est Barbapapa ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa/barbapapa.jpg"
+            ],
+            "wrong_answers": [
+                "Vert",
+                "Bleu",
+                "Jaune"
+            ],
+            "good_answer": "Rose"
+        },
+        "12": {
+            "question": "Comment s'appelle l'épouse de Barbapapa ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa/Barbamama.jpg"
+            ],
+            "wrong_answers": [
+                "Barbalala",
+                "Barbabelle",
+                "Barbotine"
+            ],
+            "good_answer": "Barbamama"
+        },
+        "13": {
+            "question": "Combien d'enfants ont Barbapapa et Barbamama ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "wrong_answers": [
+                "Cinq",
+                "Neuf",
+                "Douze"
+            ],
+            "good_answer": "Sept"
+        },
+        "14": {
+            "question": "Quelle formule prononcent-ils pour changer de forme ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "wrong_answers": [
+                "Abracadabra",
+                "Simsalabim",
+                "Pouf pouf"
+            ],
+            "good_answer": "Houp la barbatruc"
+        },
+        "15": {
+            "question": "Quelle est la passion principale de Barbidur ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa/barbidur.jpg"
+            ],
+            "wrong_answers": [
+                "La musique",
+                "La lecture",
+                "La cuisine"
+            ],
+            "good_answer": "Le sport"
+        },
+        "16": {
+            "question": "De quelle couleur est Barbamama ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa/barbamama.jpg"
+            ],
+            "wrong_answers": [
+                "Violette",
+                "Blanche",
+                "Orange"
+            ],
+            "good_answer": "Noire"
+        },
+        "17": {
+            "question": "Quel enfant adore les animaux et la nature ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa/barbidou.jpg"
+            ],
+            "wrong_answers": [
+                "Barbibul",
+                "Barbotine",
+                "Barbouille"
+            ],
+            "good_answer": "Barbidou"
+        },
+        "18": {
+            "question": "De quelle couleur est Barbotine, la passionnée de lecture ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa/barbotine.jpg"
+            ],
+            "wrong_answers": [
+                "Violette",
+                "Verte",
+                "Bleue"
+            ],
+            "good_answer": "Orange"
+        },
+        "19": {
+            "question": "Dans quel pays le premier livre en 1970 a-t-il été publié ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/barbapapa.jpg"
+            ],
+            "wrong_answers": [
+                "Aux États-Unis",
+                "En Belgique",
+                "Au Japon"
+            ],
+            "good_answer": "En France"
         }
     }
 }

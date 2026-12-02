@@ -8,7 +8,7 @@
     "generation_max": "1970s",
     "questions": {
         "1": {
-            "question": "Quel est le nom du personnage joué par Charlie Sheen dans 'Spin City' ?",
+            "question": "Quel est le personnage de Charlie Sheen dans la série ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -32,7 +32,7 @@
             "good_answer": "Charlie Crawford"
         },
         "2": {
-            "question": "Quel est le nom du personnage joué par Michael J Fox dans 'Spin City' ?",
+            "question": "Quel est le nom du personnage joué par Michael J Fox ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -56,7 +56,7 @@
             "good_answer": "Michael Patrick Flaherty"
         },
         "3": {
-            "question": "Quel est le nom du maire de New-York dans 'Spin City' ?",
+            "question": "Quel est le nom du maire de New-York ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -80,7 +80,7 @@
             "good_answer": "Randall Winston"
         },
         "4": {
-            "question": "Quel est le prénom de ce personnage de 'Spin City' ?",
+            "question": "Quel est le prénom de ce personnage ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -104,7 +104,7 @@
             "good_answer": "Ashley"
         },
         "5": {
-            "question": "Quel est ce personnage de 'Spin City' ?",
+            "question": "Quel est ce personnage ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -128,7 +128,7 @@
             "good_answer": "Stuart Bondek"
         },
         "6": {
-            "question": "Quel est ce personnage de 'Spin City' ?",
+            "question": "Quel est ce personnage ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -152,7 +152,7 @@
             "good_answer": "Carter Heywood"
         },
         "7": {
-            "question": "Quel est ce personnage de 'Spin City' ?",
+            "question": "Quel est ce personnage ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -176,7 +176,7 @@
             "good_answer": "James Hobert"
         },
         "8": {
-            "question": "Quel est ce personnage de 'Spin City' ?",
+            "question": "Quel est ce personnage ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -200,7 +200,7 @@
             "good_answer": "Paul Lassiter"
         },
         "9": {
-            "question": "Quel est ce personnage de 'Spin City' ?",
+            "question": "Quel est ce personnage ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 10,
             "answer_timeout": 3,
@@ -270,6 +270,174 @@
                 "Washington"
             ],
             "good_answer": "New-York"
+        },
+        "12": {
+            "question": "Comment s'appelle le maire gaffeur interprété par Barry Bostwick ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "Paul Lassiter",
+                "Stuart Bondek",
+                "Carter Heywood"
+            ],
+            "good_answer": "Randall Winston"
+        },
+        "13": {
+            "question": "Quel acteur remplace Michael J. Fox dans le rôle principal à partir de la saison 5 ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "Matthew Perry",
+                "Alec Baldwin",
+                "Emilio Estevez"
+            ],
+            "good_answer": "Charlie Sheen"
+        },
+        "14": {
+            "question": "Quel poste occupe Paul Lassiter à la mairie ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "Chef de cabinet",
+                "Garde du corps",
+                "Conseiller juridique"
+            ],
+            "good_answer": "Attaché de presse"
+        },
+        "15": {
+            "question": "Comment s'appelle le chien aveugle et suicidaire de Carter Heywood ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "Sparky",
+                "Max",
+                "Buster"
+            ],
+            "good_answer": "Rags"
+        },
+        "16": {
+            "question": "Quelle actrice joue Caitlin Moore à partir de la saison 4 ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "Connie Britton",
+                "Carla Gugino",
+                "Jennifer Esposito"
+            ],
+            "good_answer": "Heather Locklear"
+        },
+        "17": {
+            "question": "Quel est le titre du livre écrit par le maire Randall Winston ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "C'est arrivé demain",
+                "Mon rêve américain",
+                "Le maire et moi"
+            ],
+            "good_answer": "Avoir un rêve"
+        },
+        "18": {
+            "question": "Qui est le co-créateur de la série ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 3,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/spin_city/spin_city.jpg"
+            ],
+            "wrong_answers": [
+                "Greg Daniels",
+                "Michael Schur",
+                "Chuck Lorre"
+            ],
+            "good_answer": "Bill Lawrence"
         }
     }
 }
