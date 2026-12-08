@@ -269,6 +269,318 @@
                 "Astérix"
             ],
             "good_answer": "Obélix"
+        },
+        "12": {
+            "question": "Quel est le nom du chien d'Obélix ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Panoramix",
+                "Abraracourcix",
+                "Assurancetourix"
+            ],
+            "good_answer": "Idéfix"
+        },
+        "13": {
+            "question": "Qui prépare la potion magique du village des Gaulois ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Ordralfabétix",
+                "Cétautomatix",
+                "Agecanonix"
+            ],
+            "good_answer": "Panoramix"
+        },
+        "14": {
+            "question": "Quel animal Obélix préfère-t-il chasser et manger ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Le lapin",
+                "Le loup",
+                "Le cerf"
+            ],
+            "good_answer": "Le sanglier"
+        },
+        "15": {
+            "question": "Quel est le métier de Cétautomatix ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Poissonnier",
+                "Barde",
+                "Chef du village"
+            ],
+            "good_answer": "Forgeron"
+        },
+        "15": {
+            "question": "Pourquoi Obélix n'a pas besoin de boire de potion magique",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Allergique",
+                "Préfère la cervoise",
+                "Déjà assez fort"
+            ],
+            "good_answer": "Tombé dedans petit"
+        },
+        "16": {
+            "question": "Comment s'appelle le barde du village des Gaulois ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Falbala",
+                "Bonemine",
+                "Tragicomix"
+            ],
+            "good_answer": "Assurancetourix"
+        },
+        "17": {
+            "question": "Quels sont les deux créateurs historiques d'Astérix ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Hergé et Franquin",
+                "Morris et Peyo",
+                "Gotlib et Claire Bretécher"
+            ],
+            "good_answer": "Goscinny et Uderzo"
+        },
+        "18": {
+            "question": "Quel est le cri de guerre des pirates quand ils voient arriver les Gaulois ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Par Toutatis !",
+                "Pas de quartier !",
+                "Mille sabords !"
+            ],
+            "good_answer": "A l'abordage !"
+        },
+        "19": {
+            "question": "Quel est le métier d'Ordralfabétix dans le village ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Forgeron",
+                "Barde",
+                "Aubergiste"
+            ],
+            "good_answer": "Poissonnier"
+        },
+        "20": {
+            "question": "Qui est le doyen du village gaulois ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Cétautomatix",
+                "Tragicomix",
+                "Numérobis"
+            ],
+            "good_answer": "Agecanonix"
+        },
+        "21": {
+            "question": "Quel architecte égyptien fait appel à Panoramix dans Astérix et Cléopâtre ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Amonbofis",
+                "Tournevis",
+                "César"
+            ],
+            "good_answer": "Numérobis"
+        },
+        "22": {
+            "question": "Qui est le neveu citadin d'Abraracourcix, venu de Lutèce ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Tragicomix",
+                "Astérix",
+                "Amonbofis"
+            ],
+            "good_answer": "Goudurix"
+        },
+        "23": {
+            "question": "Quel personnage romain est l'ennemi juré d'Astérix et d'Obélix ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 10,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "waiting_answer_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/dessins_animes/asterix/asterix.jpg"
+            ],
+            "wrong_answers": [
+                "Marcus Junius Brutus",
+                "Caius Bonus",
+                "Amonbofis"
+            ],
+            "good_answer": "Tullius Octopus"
         }
     }
 }

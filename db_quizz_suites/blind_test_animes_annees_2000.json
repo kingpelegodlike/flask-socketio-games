@@ -9,13 +9,14 @@
         "1": {
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 90,
-            "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 57.0,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Code Geass Opening COLORS",
             "waiting_answer_media": [
                 "G8CFuZ9MseQ.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -34,13 +35,14 @@
         "2": {
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 90,
-            "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 50.0,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "D Gray Man Opening 3 doubt and trust",
             "waiting_answer_media": [
                 "xWK2HWHP3fc.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -59,13 +61,14 @@
         "3": {
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 90,
-            "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 57.0,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Naruto Shippuden Opening 6 Sign",
             "waiting_answer_media": [
                 "97dkzVU4p-M.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -84,13 +87,14 @@
         "4": {
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 90,
-            "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 6.0,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Blood+ Opening 3 colors of the heart",
             "waiting_answer_media": [
                 "KSI_lwmtcoo.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -109,13 +113,14 @@
         "5": {
             "question": "De quel Anime vient ce générique ? ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 90,
-            "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 56.0,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Bleach Opening 9 Velonica",
             "waiting_answer_media": [
                 "FKqAe4HRdr8.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -135,12 +140,13 @@
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
             "waiting_answer_timeout": 30,
-            "waiting_answer_start_time": 52.0,
+            "waiting_answer_start_time": 53.0,
             "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Darker than Black Opening 1 Howling",
             "waiting_answer_media": [
                 "y1s0-X9O2ho.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -159,13 +165,14 @@
         "7": {
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 90,
-            "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 48.0,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Gurren Lagann Opening 1 Sorairo Days",
             "waiting_answer_media": [
                 "FwgMxjhXkKo.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -210,13 +217,14 @@
         "9": {
             "question": "De quel Anime vient ce générique ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 80,
+            "waiting_answer_timeout": 30,
             "waiting_answer_start_time": 0.0,
-            "answer_timeout": 3,
+            "answer_timeout": 5,
             "question_media": [
                 "/static/sounds/countdown.mp3",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
             ],
+            "waiting_answer_title": "Death Note Opening 1 the WORLD",
             "waiting_answer_media": [
                 "EtGhFQ88mjc.yt",
                 "/static/images/animes/quizz_animes_annees_2000.jpg"
@@ -283,6 +291,448 @@
                 "Hunter x Hunter"
             ],
             "good_answer": "One Piece"
+        },
+        "12": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 50.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Samurai Champloo Opening battlecry",
+            "waiting_answer_media": [
+                "Eq6EYcpWB_c.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Fairy Tail",
+                "Code Geass",
+                "Elfen Lied"
+            ],
+            "good_answer": "Samurai Champloo"
+        },
+        "13": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Naruto Opening 2 Haruka Kanata",
+            "waiting_answer_media": [
+                "RiQrbSuLrsU.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/naruto/naruto_logo.jpg"
+            ],
+            "wrong_answers": [
+                "D.Gray-man",
+                "Code Geass",
+                "Bleach"
+            ],
+            "good_answer": "Naruto"
+        },
+        "14": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Naruto Opening 4 Go",
+            "waiting_answer_media": [
+                "GBE1VkrL8b0.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/naruto/naruto_logo.jpg"
+            ],
+            "wrong_answers": [
+                "D.Gray-man",
+                "Code Geass",
+                "Bleach"
+            ],
+            "good_answer": "Naruto"
+        },
+        "15": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 45.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Naruto Shippuden Opening 3 Blue Bird",
+            "waiting_answer_media": [
+                "2upuBiEiXDk.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/naruto/naruto_shippuden.jpg"
+            ],
+            "wrong_answers": [
+                "D.Gray-man",
+                "Code Geass",
+                "Dragon Ball Z"
+            ],
+            "good_answer": "Naruto Shippuden"
+        },
+        "16": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Fullmetal Alchemist Opening 1 Melissa",
+            "waiting_answer_media": [
+                "1HOhxibhCWg.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "D.Gray-man",
+                "Dragon Ball Z",
+                "Soul Eater"
+            ],
+            "good_answer": "Fullmetal Alchemist"
+        },
+        "17": {
+            "question": "De quel Anime vient ce générique ? ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Bleach Opening 1 Asterisk",
+            "waiting_answer_media": [
+                "wW9TwZdWpjw.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/bleach.jpg"
+            ],
+            "wrong_answers": [
+                "One Piece",
+                "Naruto",
+                "Soul Eater"
+            ],
+            "good_answer": "Bleach"
+        },
+        "18": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 58.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "One Piece Opening 2 Believe",
+            "waiting_answer_media": [
+                "eiaca1Oy9m8.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/one_piece.jpg"
+            ],
+            "wrong_answers": [
+                "Fairy Tail",
+                "Dragon Ball Z",
+                "Hunter x Hunter"
+            ],
+            "good_answer": "One Piece"
+        },
+        "19": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Elfen Lied Opening Lilium",
+            "waiting_answer_media": [
+                "9GaVESwssxU.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Death Note",
+                "Fullmetal Alchemist",
+                "Hunter x Hunter"
+            ],
+            "good_answer": "Elfen Lied"
+        },
+        "20": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Soul Eater Opening 1 Resonance",
+            "waiting_answer_media": [
+                "zzJ8U8OtEsE.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Elfen Lied",
+                "Fullmetal Alchemist",
+                "Hunter x Hunter"
+            ],
+            "good_answer": "Soul Eater"
+        },
+        "21": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 5.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Naruto Ending 1 Wind",
+            "waiting_answer_media": [
+                "wzoIZO8WbI8.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/naruto/naruto_logo.jpg"
+            ],
+            "wrong_answers": [
+                "D.Gray-man",
+                "Code Geass",
+                "Bleach"
+            ],
+            "good_answer": "Naruto"
+        },
+        "22": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 40.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Fullmetal Alchemist Ending 1 Kesenai Tsumi",
+            "waiting_answer_media": [
+                "iKYlZ3UbCBw.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "D.Gray-man",
+                "Dragon Ball Z",
+                "Soul Eater"
+            ],
+            "good_answer": "Fullmetal Alchemist"
+        },
+        "23": {
+            "question": "De quel Anime vient ce générique ? ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Bleach Ending 1 Life is Like a Boat",
+            "waiting_answer_media": [
+                "hYD6Ocj8dp8.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/bleach.jpg"
+            ],
+            "wrong_answers": [
+                "Naruto Shippuden",
+                "Naruto",
+                "Soul Eater"
+            ],
+            "good_answer": "Bleach"
+        },
+        "24": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 52.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Samurai Champloo Ending Shiki no Uta",
+            "waiting_answer_media": [
+                "mQAfG3DgG7M.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Fairy Tail",
+                "Code Geass",
+                "Elfen Lied"
+            ],
+            "good_answer": "Samurai Champloo"
+        },
+        "25": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 20.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Death Note Ending 1 Alumina",
+            "waiting_answer_media": [
+                "pBiFmadbQg8.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Monster",
+                "Parasyte",
+                "Psycho-Pass"
+            ],
+            "good_answer": "Death Note"
+        },
+        "26": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 54.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Bakemonogatari Ending Kimi no Shiranai",
+            "waiting_answer_media": [
+                "lnKyr-vI3u8.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Death Note",
+                "Parasyte",
+                "Psycho-Pass"
+            ],
+            "good_answer": "Bakemonogatari"
+        },
+        "27": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 34.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "The Melancholy of Haruhi Suzumiya Ending Hare Hare Yukai",
+            "waiting_answer_media": [
+                "x2iKC0C32-g.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Death Note",
+                "Bakemonogatari",
+                "Psycho-Pass"
+            ],
+            "good_answer": "The Melancholy of Haruhi Suzumiya"
+        },
+        "28": {
+            "question": "De quel Anime vient ce générique ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 15.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "waiting_answer_title": "Eureka Seven Opening 2 Shonen Heart",
+            "waiting_answer_media": [
+                "i81fGPmMpj4.yt",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/animes/quizz_animes_annees_2000.jpg"
+            ],
+            "wrong_answers": [
+                "Bleach",
+                "Bakemonogatari",
+                "Psycho-Pass"
+            ],
+            "good_answer": "Eureka Seven"
         }
     }
 }
