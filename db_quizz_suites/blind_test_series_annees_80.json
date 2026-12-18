@@ -634,7 +634,7 @@
         "26": {
             "question": "Quel est le nom de cette série ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 35,
+            "waiting_answer_timeout": 30,
             "waiting_answer_start_time": 36.0,
             "answer_timeout": 5,
             "question_media": [
@@ -659,7 +659,7 @@
         "27": {
             "question": "Quel est le nom de cette série ?",
             "question_timeout": 5,
-            "waiting_answer_timeout": 35,
+            "waiting_answer_timeout": 30,
             "waiting_answer_start_time": 44.0,
             "answer_timeout": 5,
             "question_media": [
@@ -680,6 +680,81 @@
                 "8 ca suffit"
             ],
             "good_answer": "La Fête à la maison"
+        },
+        "28": {
+            "question": "Quel est le nom de cette série ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 22.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "waiting_answer_media": [
+                "KH32ckn0qG8.yt",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "wrong_answers": [
+                "Star Trek",
+                "CHiPs",
+                "Riptide"
+            ],
+            "good_answer": "V"
+        },
+        "29": {
+            "question": "Quel est le nom de cette série ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 66.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "waiting_answer_media": [
+                "ovz3ZnfySaI.yt",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "wrong_answers": [
+                "L'Homme qui tombe à pic",
+                "Colt Seavers",
+                "Steve Austeen"
+            ],
+            "good_answer": "L'Homme qui valait trois milliards"
+        },
+        "30": {
+            "question": "Quel est le nom de cette série avec ce générique originale ?",
+            "question_timeout": 5,
+            "waiting_answer_timeout": 30,
+            "waiting_answer_start_time": 0.0,
+            "answer_timeout": 5,
+            "question_media": [
+                "/static/sounds/countdown.mp3",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "waiting_answer_media": [
+                "8sKX3tWaOew.yt",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "answer_media": [
+                "/static/sounds/timeout.mp3",
+                "/static/images/series/series_annees_80.jpg"
+            ],
+            "wrong_answers": [
+                "Dinastie",
+                "Les Feux de l'Amour",
+                "Alf"
+            ],
+            "good_answer": "Dallas"
         }
     }
 }
